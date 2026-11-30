@@ -4,7 +4,8 @@
 
 ```bash
 # coming soon
-pip install tiny-cron
+# From GitHub (recommended -- not yet on PyPI)
+pip install https://github.com/hussain-alsaibai/tiny-cron.git
 ```
 
 ## Why?
