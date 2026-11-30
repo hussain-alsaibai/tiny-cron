@@ -5,7 +5,7 @@
 ```bash
 # coming soon
 # From GitHub (recommended -- not yet on PyPI)
-pip install https://github.com/hussain-alsaibai/tiny-cron.git
+pip install git+https://github.com/hussain-alsaibai/tiny-cron.git
 ```
 
 ## Why?
